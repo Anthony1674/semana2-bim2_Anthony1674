@@ -40,3 +40,6 @@ public class Ejemplo042 {
     }
 
 }
+/*
+double sirve para guardar números decimales de doble precisión
+*/
