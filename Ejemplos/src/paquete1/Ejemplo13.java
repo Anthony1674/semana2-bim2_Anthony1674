@@ -1,9 +1,5 @@
 /*
-    Estudiante:Luis - M1:8.1 M2:7.9 PROM: 8,0000
-    Estudiante:Ana - promedio final: 9,1000
-    Estudiante:Mónica - promedio final: 9,6000
-    Estudiante:José - promedio final: 9,9000
-    Estudiante:Juan - promedio final: 9,8000
+   
  */
 package paquete1;
 
