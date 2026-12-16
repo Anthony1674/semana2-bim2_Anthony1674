@@ -34,6 +34,9 @@ public class Ejemplo011 {
         
         int tamaño = arreglo1.length;
         System.out.printf("%d\n",tamaño);
+        /*
+        el .length sirve para ver  cuántos elementos caben en ellos
+        */
     }
 
 }

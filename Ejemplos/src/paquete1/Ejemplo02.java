@@ -31,7 +31,7 @@ public class Ejemplo02 {
         
         // arreglo de tipo String
         String[] arreglo4 = new String[5];
-        System.out.println(arreglo4[0]);
+        System.out.println(arreglo4[4]);
         
         // arreglo de tipo boleano
         boolean[] arreglo5 = new boolean[5];
